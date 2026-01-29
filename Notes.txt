@@ -1,0 +1,117 @@
+<!-- <script setup>
+import HelloWorld from './components/HelloWorld.vue'
+import TheWelcome from './components/TheWelcome.vue'
+</script>
+
+<template>
+  <header>
+    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+
+    <div class="wrapper">
+      <HelloWorld msg="You did it!" />
+    </div>
+  </header>
+
+  <main>
+    <TheWelcome />
+  </main>
+</template>
+
+<style scoped>
+header {
+  line-height: 1.5;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 2rem;
+}
+
+@media (min-width: 1024px) {
+  header {
+    display: flex;
+    place-items: center;
+    padding-right: calc(var(--section-gap) / 2);
+  }
+
+  .logo {
+    margin: 0 2rem 0 0;
+  }
+
+  header .wrapper {
+    display: flex;
+    place-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+</style> -->
+
+<!-- <script setup> -->
+<!-- // import { ref } from 'vue';
+
+// const firstName = 'Famous'
+// const lastName = 'Brunel'
+// const userName = 'highfiveUser'
+// const tasksCount = 2
+
+// const loggedIn = true
+// const isAdmin = false
+
+// const users = ref([
+//   { id: 1, name: 'Alice', age: 28, email: 'alice@example.com', avatar: 'https://picsum.photos/200/200?random=1', hobbies: ['Lecture', 'Yoga', 'Cuisine'], skills: ['HTML', 'CSS', 'Vue.js'] }, 
+//   { id: 2, name: 'Bob', age: 32, email: 'bob@example.com', avatar: 'https://picsum.photos/200/200?random=2', hobbies: ['Football', 'Coding', 'Gaming'], skills: ['JavaScript', 'Node.js', 'React'] }, 
+//   { id: 3, name: 'Carla', age: 24, email: 'carla@example.com', avatar: 'https://picsum.photos/200/200?random=3', hobbies: ['Dessin', 'Photographie'], skills: ['Photoshop', 'Illustrator'] }, 
+//   { id: 4, name: 'David', age: 29, email: 'david@example.com', avatar: 'https://picsum.photos/200/200?random=4', hobbies: ['Musique', 'Voyages'], skills: ['Guitare', 'Composition'] }, 
+//   { id: 5, name: 'Emma', age: 31, email: 'emma@example.com', avatar: 'https://picsum.photos/200/200?random=5', hobbies: ['Natation', 'Lecture'], skills: ['Management', 'Organisation'] }, 
+//   { id: 6, name: 'Frank', age: 27, email: 'frank@example.com', avatar: 'https://picsum.photos/200/200?random=6', hobbies: ['Jeux vidéo', 'Cuisine'], skills: ['C++', 'Python', 'Vue.js'] }, 
+//   { id: 7, name: 'Grace', age: 26, email: 'grace@example.com', avatar: 'https://picsum.photos/200/200?random=7', hobbies: ['Yoga', 'Photographie'], skills: ['HTML', 'CSS', 'Sass'] }, 
+//   { id: 8, name: 'Henry', age: 34, email: 'henry@example.com', avatar: 'https://picsum.photos/200/200?random=8', hobbies: ['Football', 'Musique'], skills: ['JavaScript', 'Node.js'] }, 
+//   { id: 9, name: 'Isabelle', age: 30, email: 'isabelle@example.com', avatar: 'https://picsum.photos/200/200?random=9', hobbies: ['Lecture', 'Voyage'], skills: ['UX', 'UI', 'Figma'] }, 
+//   { id: 10, name: 'Jack', age: 25, email: 'jack@example.com', avatar: 'https://picsum.photos/200/200?random=10', hobbies: ['Coding', 'Musique'], skills: ['JavaScript', 'Vue.js', 'Node.js'] }
+// ])
+
+// function test(user){
+//   console.log(user);
+// }
+
+// function editName(user){
+//   let val = prompt('Entrer le nom a modifier')
+//   // if(val.length === 0) return
+//   while(val.length === 0){
+//     val = prompt('Entrer le nom a modifier')   
+// }
+//   user.name = val
+// }
+
+// function addHobbie(user){
+//   let val = prompt('Entrer un hobbie')
+//   while(val.length === 0){
+//     val = prompt('Entrer un hobbie')   
+// }
+//   user.hobbies.push(...val.split(","))
+// } -->
+<!-- </script> -->
+
+<!-- <template> -->
+  <!-- <p>Bonjour {{ lastName }} {{ firstName }}, vous avez {{ tasksCount }} taches</p> -->
+  <!-- <p v-if="loggedIn && isAdmin">➡ Bienvenue sur votre Dashboard {{ lastName }}{{ firstName }}</p>
+
+ <p v-else-if="loggedIn && !isAdmin">Bienvenue utilisateur {{ userName }}</p>
+ 
+ <button v-else>Connectez-vous</button> -->
+
+
+ <!-- <div @click="test(user)" v-for="user in users" :key="user.id" style="background-color: lightblue; margin: 1rem; padding: 1rem; border-radius: 8px; cursor: pointer;">
+  <img :src="user.avatar" :alt="'Photo de ' + user.name" width="150">
+  <h2><strong>Name:</strong> {{ user.name }}</h2>
+
+  <p :style="user.age > 30 ? 'border: 1px solid black' :'border: 1px solid green'">Age: {{ user.age }}</p>
+
+  <p>Email: {{ user.email }}</p>
+  <p>Hobbies: {{ user.hobbies.join(", ") }}</p>
+  <p>Skills: {{ user.skills.join(", ") }}</p>
+  <button @click="editName(user)">Edit name</button>
+  <button @click="addHobbie(user)">Add hobbie</button>
+ </div> -->
+<!-- </template>   -->
+
